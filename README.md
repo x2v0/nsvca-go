@@ -31,6 +31,11 @@ wta.yaml
 Makefile
 ```
 
+## Скриншоты
+
+![nsvca-go — /api/hello](docs/nsvca-go-1.jpg)
+![nsvca-go — /api/info](docs/nsvca-go-2.jpg)
+
 ## Сборка
 
 ```bash
